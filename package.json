@@ -1,0 +1,26 @@
+{
+  "name": "multi-lang-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "多语言学习平台 - 11 语种词汇发音表、字母表、口语、语法、课本与真题（纯静态单页应用）",
+  "scripts": {
+    "build": "node build.js",
+    "serve": "node test/server.js",
+    "test": "node test/interactions.js",
+    "shots": "node test/shots.js",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name=multi-lang-platform"
+  },
+  "keywords": [
+    "language-learning",
+    "vocabulary",
+    "tts",
+    "static-site"
+  ],
+  "author": "Xiaoxiao222z",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "puppeteer-core": "^25.19.0",
+    "wrangler": "^4.170.0"
+  }
+}
